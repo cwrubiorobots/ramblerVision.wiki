@@ -21,3 +21,11 @@ sudo apt-get install python-opencv python-picamera
 ```
 
 Follow additional installation instructions for picamera found at <http://picamera.readthedocs.org/en/release-1.10/install2.html>
+
+Clone this repository to get the latest version of the ramblerVision code.
+
+Make sure your hardware is all set up correctly.
+
+Run the code!
+
+Check the command line options available to use different features!
